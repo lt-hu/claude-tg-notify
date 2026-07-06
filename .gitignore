@@ -1,0 +1,6 @@
+# 真实凭据,绝不提交
+tg.env
+
+# 运行时日志(可能含敏感命令/路径)
+hook-debug.log
+hook-debug.log.tmp
